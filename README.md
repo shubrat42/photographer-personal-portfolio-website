@@ -63,8 +63,8 @@ the `src` in the content files.
 
 ## Before going live
 
-1. Confirm the email, socials and domain (the placeholder `harshsingh.photo`
-   appears in `site.ts`, `layout.tsx`, `sitemap.ts` and `robots.ts`).
+1. Confirm the email and social links, and point the domain in `layout.tsx`,
+   `sitemap.ts` and `robots.ts` at your own (the Vercel URL is used today).
 2. Swap in real photographs and captions.
 3. Check the studio details on `/contact` (fees, turnaround, travel).
 4. Optionally wire the contact form to a transactional email service; today it
