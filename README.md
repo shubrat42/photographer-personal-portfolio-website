@@ -1,4 +1,4 @@
-# Noor — Photographer Portfolio
+# Harsh Singh — Photographer Portfolio
 
 A complete, production-ready photographer portfolio built with Next.js (App
 Router), TypeScript and Tailwind CSS v4. The structure and interaction model
@@ -6,10 +6,9 @@ follow the reference the brief pointed at — editorial type, full-bleed imagery
 a scroll-driven film, a play room and an after-hours index — with original copy,
 original placeholder photography and a fresh visual identity.
 
-> Placeholder identity: **Noor** is a fictional photographer. Every word on the
-> site, the studio name, email and social links are placeholders, ready to be
-> replaced with the owner's own content. Photography is AI-generated for layout
-> purposes.
+> **Harsh Singh** is the photographer. The remaining copy, email, domain and
+> social links are still placeholders, ready to be replaced with the owner's own
+> content. Photography is AI-generated for layout purposes.
 
 ## Getting started
 
@@ -64,8 +63,8 @@ the `src` in the content files.
 
 ## Before going live
 
-1. Replace the placeholder name, email, socials and domain (`noor.photo` appears
-   in `layout.tsx`, `sitemap.ts` and `robots.ts`).
+1. Confirm the email, socials and domain (the placeholder `harshsingh.photo`
+   appears in `site.ts`, `layout.tsx`, `sitemap.ts` and `robots.ts`).
 2. Swap in real photographs and captions.
 3. Check the studio details on `/contact` (fees, turnaround, travel).
 4. Optionally wire the contact form to a transactional email service; today it

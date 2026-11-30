@@ -1,10 +1,10 @@
 export const site = {
-  name: "Noor",
+  name: "Harsh Singh",
   role: "Photographer",
   tagline: "Light, held.",
   description:
-    "Noor is a photographer working between Jaipur and the rest of the world — portraits, architecture and quiet landscapes, mostly on film.",
-  email: "studio@noor.photo",
+    "Harsh Singh is a photographer working between Jaipur and the rest of the world — portraits, architecture and quiet landscapes, mostly on film.",
+  email: "studio@harshsingh.photo",
   based: "Jaipur, India",
   scope: "Working worldwide",
   availability: "Booking commissions — 2027",

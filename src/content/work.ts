@@ -97,7 +97,7 @@ export const works: Work[] = [
       },
     ],
     credits:
-      "Photographs and text by Noor. 35mm and medium format, colour negative. First edition printed in Jaipur, 2025.",
+      "Photographs and text by Harsh Singh. 35mm and medium format, colour negative. First edition printed in Jaipur, 2025.",
   },
   {
     slug: "concrete-prayers",
@@ -159,7 +159,7 @@ export const works: Work[] = [
       },
     ],
     credits:
-      "Commissioned by Atelier North for the essay ‘The Public Room’. Photographs by Noor, 2024. Medium format, colour negative.",
+      "Commissioned by Atelier North for the essay ‘The Public Room’. Photographs by Harsh Singh, 2024. Medium format, colour negative.",
   },
   {
     slug: "night-shift",
@@ -221,7 +221,7 @@ export const works: Work[] = [
       },
     ],
     credits:
-      "Private commission, 2026. Photographs by Noor. 35mm, available light. Prints at Atelier Nine, Mumbai.",
+      "Private commission, 2026. Photographs by Harsh Singh. 35mm, available light. Prints at Atelier Nine, Mumbai.",
   },
   {
     slug: "salt-and-distance",
@@ -283,7 +283,7 @@ export const works: Work[] = [
       },
     ],
     credits:
-      "Commissioned by Meridian Review, 2023. Photographs and text by Noor. Medium format, colour negative. The series was printed in issue 14.",
+      "Commissioned by Meridian Review, 2023. Photographs and text by Harsh Singh. Medium format, colour negative. The series was printed in issue 14.",
   },
   {
     slug: "still",
@@ -344,7 +344,7 @@ export const works: Work[] = [
       },
     ],
     credits:
-      "Personal series, 2024–ongoing. Photographs by Noor. Medium format, available window light. Shown at the Jaipur Open, 2025.",
+      "Personal series, 2024–ongoing. Photographs by Harsh Singh. Medium format, available window light. Shown at the Jaipur Open, 2025.",
   },
 ];
 

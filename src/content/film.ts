@@ -20,8 +20,8 @@ export const film = {
   intro:
     "A film about distance, made over three mornings on the salt flats of Kutch. Photographed, cut and scored in the studio. Scroll to move through it.",
   credits: [
-    { label: "Direction & photography", value: "Noor" },
-    { label: "Edit", value: "Noor, with Aditi Rao" },
+    { label: "Direction & photography", value: "Harsh Singh" },
+    { label: "Edit", value: "Harsh Singh, with Aditi Rao" },
     { label: "Sound", value: "Field recordings, Kutch" },
     { label: "Grade", value: "Studio, Jaipur" },
     { label: "Featuring", value: "The salt workers of Little Rann" },

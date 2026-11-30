@@ -6,7 +6,7 @@ import { ContactForm } from "@/components/contact-form";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Commissions, prints, editorial and collaborations. Write to Noor about what you are making.",
+    "Commissions, prints, editorial and collaborations. Write to Harsh Singh about what you are making.",
 };
 
 export default function ContactPage() {

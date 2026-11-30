@@ -142,7 +142,7 @@ export default function HomePage() {
             <Reveal delay={220}>
               <div className="mt-14 flex flex-wrap items-center gap-x-10 gap-y-4 border-t border-ink/10 pt-6">
                 <span className="display-italic text-lg text-ink/70">
-                  Noor
+                  Harsh Singh
                 </span>
                 <span className="label-sm text-mute">
                   Jaipur · Working worldwide

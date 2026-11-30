@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { works } from "@/content/work";
 import { experiments } from "@/content/experiments";
 
-const base = "https://noor.photo";
+const base = "https://harshsingh.photo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

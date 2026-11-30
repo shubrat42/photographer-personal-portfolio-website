@@ -164,7 +164,7 @@ export default async function WorkDetailPage({ params }: PageProps) {
               {work.credits}
             </p>
             <p className="mt-6 text-xs text-mute">
-              All photographs and text on this page are original work by Noor.
+              All photographs and text on this page are original work by Harsh Singh.
               Please ask before reproducing anything.
             </p>
           </div>

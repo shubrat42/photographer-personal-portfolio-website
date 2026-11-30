@@ -9,7 +9,7 @@ import { ScrollProgress } from "@/components/scroll-progress";
 import { site } from "@/content/site";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://noor.photo"),
+  metadataBase: new URL("https://harshsingh.photo"),
   title: {
     default: `${site.name} — ${site.role}`,
     template: `%s — ${site.name}`,

@@ -56,7 +56,7 @@ export function Header() {
 
       <header
         className={`fixed left-1/2 top-3 z-[90] w-[calc(100%-1.5rem)] -translate-x-1/2 transition-[max-width] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] md:top-5 ${
-          open ? "max-w-[36rem]" : "max-w-[19rem]"
+          open ? "max-w-[36rem]" : "max-w-[23rem]"
         }`}
       >
         <nav
@@ -70,10 +70,10 @@ export function Header() {
               onClick={() => setOpen(false)}
               className="group flex min-w-0 items-baseline gap-2"
             >
-              <span className="display text-[27px] leading-none tracking-[0.01em]">
+              <span className="display text-[25px] leading-none tracking-[0.01em]">
                 {site.name}
               </span>
-              <span className="label-sm hidden text-mute transition-colors group-hover:text-ink sm:inline">
+              <span className="label-sm hidden text-mute transition-colors group-hover:text-ink md:inline">
                 {site.role}
               </span>
             </Link>
