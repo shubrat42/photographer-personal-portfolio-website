@@ -1,0 +1,25 @@
+export const site = {
+  name: "Noor",
+  role: "Photographer",
+  tagline: "Light, held.",
+  description:
+    "Noor is a photographer working between Jaipur and the rest of the world — portraits, architecture and quiet landscapes, mostly on film.",
+  email: "studio@noor.photo",
+  based: "Jaipur, India",
+  scope: "Working worldwide",
+  availability: "Booking commissions — 2027",
+  navigation: [
+    { label: "Work", href: "/work" },
+    { label: "Play", href: "/play" },
+    { label: "Film", href: "/film" },
+    { label: "After hours", href: "/experiments" },
+    { label: "Contact", href: "/contact" },
+  ],
+  socials: [
+    { label: "Instagram", href: "https://www.instagram.com/" },
+    { label: "Vimeo", href: "https://vimeo.com/" },
+    { label: "Behance", href: "https://www.behance.net/" },
+  ],
+} as const;
+
+export type NavItem = (typeof site.navigation)[number];
