@@ -40,7 +40,7 @@ Everything lives in `src/content/`:
 
 - `site.ts` — name, role, tagline, email, location, socials, navigation.
 - `work.ts` — projects, each with meta, narrative sections, gallery and credits.
-- `gallery.ts` — the 61 labelled photographs on `/gallery/photos`.
+- `gallery.ts` — the 46 labelled photographs on `/gallery/photos`.
 
 Add a project by adding an object to the relevant array; routes, index pages,
 sitemap and metadata are generated from the data. No page edits required.

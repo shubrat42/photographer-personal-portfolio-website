@@ -6,7 +6,7 @@ import { PhotoWall } from "@/components/photo-wall";
 export const metadata: Metadata = {
   title: "Photos",
   description:
-    "Photographic gallery — sixty-one frames from a restaurant and hotel interiors shoot made in November 2024.",
+    "Photographic gallery — forty-six frames from a restaurant and hotel interiors shoot made in November 2024.",
 };
 
 export default function GalleryPhotosPage() {
