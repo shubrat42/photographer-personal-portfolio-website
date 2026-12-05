@@ -26,7 +26,7 @@ npm run start   # serve the production build
 | `/` | Hero, approach, selected work, contact band |
 | `/work` | Filterable index of all projects |
 | `/work/[slug]` | Case study: cover, overview, meta, narrative, gallery + lightbox, next project |
-| `/gallery/photos` | Photo gallery (empty shell, awaiting content) |
+| `/gallery/photos` | Four-column photo gallery with scroll-driven columns and lightbox |
 | `/gallery/videos` | Video gallery (empty shell, awaiting content) |
 | `/contact` | Studio details and a form that composes an email draft |
 | `not-found` | 404 |
@@ -40,6 +40,7 @@ Everything lives in `src/content/`:
 
 - `site.ts` — name, role, tagline, email, location, socials, navigation.
 - `work.ts` — projects, each with meta, narrative sections, gallery and credits.
+- `gallery.ts` — the 61 labelled photographs on `/gallery/photos`.
 
 Add a project by adding an object to the relevant array; routes, index pages,
 sitemap and metadata are generated from the data. No page edits required.

@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useCallback, useEffect } from "react";
+import { createPortal } from "react-dom";
 import type { GalleryImage } from "@/content/work";
 
 type LightboxProps = {
@@ -51,7 +52,7 @@ export function Lightbox({
   if (index === null) return null;
   const image = images[index];
 
-  return (
+  return createPortal(
     <div
       role="dialog"
       aria-modal="true"
@@ -107,6 +108,7 @@ export function Lightbox({
           Use ← → to browse
         </p>
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }

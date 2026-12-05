@@ -7,3 +7,6 @@ next-env.d.ts
 .env*.local
 .npm-cache/
 .vercel/
+
+# Source material, kept local
+WhatsApp Chat*/
