@@ -19,13 +19,13 @@ export const metadata: Metadata = {
     title: `${site.name} — ${site.role}`,
     description: site.description,
     type: "website",
-    images: ["/images/monsoon-01.jpg"],
+    images: ["/images/gallery/photos/01.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: `${site.name} — ${site.role}`,
     description: site.description,
-    images: ["/images/monsoon-01.jpg"],
+    images: ["/images/gallery/photos/01.jpg"],
   },
   robots: { index: true, follow: true },
 };

@@ -31,320 +31,314 @@ export type Work = {
 
 export const works: Work[] = [
   {
-    slug: "monsoon-light",
+    slug: "the-terrace",
     index: "01",
-    title: "Monsoon Light",
-    subtitle: "The city, holding its breath.",
-    year: "2025",
-    category: "Editorial",
-    client: "Self-initiated",
-    role: "Photography & sequencing",
-    location: "Jaipur & Bundi, India",
-    cover: "/images/monsoon-01.jpg",
-    coverAlt:
-      "A rain-soaked stone courtyard in Jaipur with a lone figure walking under an umbrella",
-    summary:
-      "A monsoon diary made across Jaipur, Bundi and the old road between them — photographs of a city that gets quieter when the rain arrives.",
-    intro:
-      "Every July the light in Rajasthan changes. It goes flat and close, the sky holds a pale lid over everything, and the streets fill with water and reflection. I wanted to photograph that weather rather than photograph around it.",
-    sections: [
-      {
-        title: "Waiting for rain",
-        body: [
-          "The series began as a way to keep working through the slowest weeks of the year. I gave myself one rule: leave the house when the sky looks wrong, and stay out until it starts to rain.",
-          "Most of the frames were made in the twenty minutes before a downpour, when the light is even and the city is still hurrying. Those minutes are worth more than a whole afternoon of clear weather.",
-        ],
-      },
-      {
-        title: "The streets go quiet",
-        body: [
-          "Rain changes how people use a street. Awnings become rooms, doorways become waiting places, and a courtyard that was crossed a hundred times a day becomes something you stop and look at.",
-          "I worked with two lenses and a pocket full of plastic bags. The first frames of each roll were usually the honest ones — before I had found a composition, while I was still looking at what was actually there.",
-        ],
-      },
-      {
-        title: "Sequencing the diary",
-        body: [
-          "The edit moves from wide street scenes toward smaller, more private images: a glass on a ledge, a shoulder, a portrait by a window while the rain kept going outside. The weather is the subject, but the mood is the story.",
-          "Twenty-two frames were printed for the first edition. Eleven are shown here.",
-        ],
-      },
-    ],
-    gallery: [
-      {
-        src: "/images/monsoon-01.jpg",
-        alt: "Wet stone courtyard with a figure walking away under an umbrella",
-        caption: "The old courtyard, first rain. Jaipur, July 2025.",
-        span: "wide",
-      },
-      {
-        src: "/images/monsoon-02.jpg",
-        alt: "A person crossing heavy rain at dusk under a streetlamp",
-        caption: "Crossing, 6.40pm. Bundi, July 2025.",
-        span: "tall",
-      },
-      {
-        src: "/images/hero-portrait.jpg",
-        alt: "Portrait of a woman beside a tall window in warm light",
-        caption: "Portrait with the window open, waiting out the storm.",
-        span: "tall",
-      },
-      {
-        src: "/images/still-02.jpg",
-        alt: "A glass of water and folded linen on a plaster ledge",
-        caption: "The last frame of the day.",
-        span: "tall",
-      },
-    ],
-    credits:
-      "Photographs and text by Harsh Singh. 35mm and medium format, colour negative. First edition printed in Jaipur, 2025.",
-  },
-  {
-    slug: "concrete-prayers",
-    index: "02",
-    title: "Concrete Prayers",
-    subtitle: "Buildings that ask you to be still.",
+    title: "The Terrace",
+    subtitle: "Tables under an open sky.",
     year: "2024",
-    category: "Architecture",
-    client: "Commissioned by Atelier North",
+    category: "Hospitality",
+    client: "Modern, Family Restaurant & Residence",
     role: "Photography",
-    location: "Ahmedabad & Chandigarh, India",
-    cover: "/images/concrete-01.jpg",
+    location: "Maharashtra, India",
+    cover: "/images/gallery/photos/01.jpg",
     coverAlt:
-      "A brutalist concrete staircase and curved wall in hard midday sunlight",
+      "Long covered terrace with tables set between planting and a green-lit stone floor",
     summary:
-      "A study of concrete, shadow and the small ceremonies of moving through a building — made over four days in Ahmedabad and Chandigarh.",
+      "A covered terrace photographed end to end — steel frame, brick, cane chairs and a stone floor that turns green once the lights are on.",
     intro:
-      "Modern Indian architecture is often photographed as sculpture, from a distance and in soft evening light. I wanted the opposite: to show how these buildings behave when you are inside them, when the sun is too bright and the concrete is too hot to touch.",
+      "The terrace is the room the building is arranged around: a steel frame over a stone floor, tables in long rows, planting down one edge and the road just past it. I photographed it through one afternoon and again after dark, when the lights changed the colour of everything that had been grey.",
     sections: [
       {
-        title: "The brief",
+        title: "Long lines",
         body: [
-          "Atelier North asked for a set of images to accompany an essay on civic modernism — not a catalogue of buildings, but a record of what it feels like to use one. We agreed on four days, two cities, and no lighting equipment.",
-          "The constraint was useful. A building that has to be photographed with what the day gives you is a building that has already decided where the good light is.",
+          "Everything here runs away from the camera. The rows of tables, the roof beams, the paving joints and the line of planters all point the same way, so most of the set is built on a single vanishing point and a floor that carries the eye out of the frame.",
+          "I worked from the aisle rather than the tables, which keeps the chairs at an angle and gives the empty room something to do. Taken from the side, the same room closes up and the depth disappears.",
         ],
       },
       {
-        title: "Following the shadow",
+        title: "Brick and cane",
         body: [
-          "I worked the same stairwell at three different hours and only kept the noonday frame, when the shadow cuts the wall in half and the handrail disappears into black. Stairs, corridors and thresholds do most of the work in this series.",
-          "The concrete turned out to be the least interesting part. What I kept photographing was the way a person pauses at the edge of a shadow before stepping into it.",
+          "Up close the terrace is three materials: red brick, cane, and pale timber. The cane backs throw a shadow pattern that changes as the sun drops, and once the lamps come on the pattern moves onto the floor instead.",
+          "These frames were made at the slower end of the day, when the tables were laid but not yet used, and the only movement was a fan and the light.",
         ],
       },
       {
-        title: "A quieter edit",
+        title: "The edge of the frame",
         body: [
-          "Eight frames were delivered, six are shown here. The essay ran them large and un-cropped, which was the right decision: these images need room around them.",
+          "The last frames step outside the seating: the courtyard, the wishing well, the sign at the entrance and the hedge the light spills onto. A restaurant is also a front door, a car park and a name in the dark.",
+          "Photographed as a set, the terrace reads as one continuous room that begins at the road and ends at the bar.",
         ],
       },
     ],
     gallery: [
       {
-        src: "/images/concrete-01.jpg",
-        alt: "Hard shadow across a brutalist staircase",
-        caption: "Stairwell, 1.05pm. Chandigarh, 2024.",
+        src: "/images/gallery/photos/03.jpg",
+        alt: "Courtyard terrace with planting, red planters and daylight beyond the roof",
+        caption: "The courtyard, looking back toward daylight. 2024.",
         span: "wide",
       },
       {
-        src: "/images/concrete-02.jpg",
-        alt: "Sunlit corridor between carved stone columns",
-        caption: "Corridor, west light. Ahmedabad, 2024.",
+        src: "/images/gallery/photos/08.jpg",
+        alt: "Terrace tables along a brick wall with cane-backed chairs",
+        caption: "Brick wall, cane backs, late afternoon.",
         span: "tall",
       },
       {
-        src: "/images/salt-02.jpg",
-        alt: "Cracked earth forming an abstract grid",
-        caption: "Ground study, the geometry at our feet.",
+        src: "/images/gallery/photos/12.jpg",
+        alt: "Terrace laid for service, the sky still bright beyond the roof",
+        caption: "Laid for service, an hour before the lights.",
+        span: "wide",
+      },
+    ],
+    credits:
+      "Photographed on site in November 2024. Canon EOS R, available light, colour.",
+  },
+  {
+    slug: "the-bar",
+    index: "02",
+    title: "The Bar",
+    subtitle: "Bottles, lit from behind.",
+    year: "2024",
+    category: "Hospitality",
+    client: "Modern, Family Restaurant & Residence",
+    role: "Photography",
+    location: "Maharashtra, India",
+    cover: "/images/gallery/photos/05.jpg",
+    coverAlt:
+      "Brick arch filled with lit bottles, seen square on",
+    summary:
+      "The bar at the back of the building: an arch of lit bottles, mirrored glass overhead, and one frame of actual work.",
+    intro:
+      "Every room in the building leads to this one. The bar sits behind a brick arch filled with bottles that are lit from the shelf, which means the brightest thing in the room is also the thing nobody is meant to look at directly.",
+    sections: [
+      {
+        title: "The shelves",
+        body: [
+          "The arch is a display case pretending to be structure. Bottles stand in rows on lit shelves, pale spirits low and darker ones high, and the whole thing is held together by the curve.",
+          "Photographed straight on it becomes a pattern. Photographed from the side, the shelves disappear and you get the counter, the stools and the angle of the mirror instead.",
+        ],
+      },
+      {
+        title: "Where the light comes from",
+        body: [
+          "Almost all of the light in these frames is coming from inside the furniture — shelf strips, a lit canopy above the counter, a screen in the corner. Nothing was added.",
+          "That is a constraint worth keeping: a room that lights itself tells you where people are supposed to stand, and the photographs get easier once you agree with it.",
+        ],
+      },
+      {
+        title: "One frame of work",
+        body: [
+          "The set ends with a bartender making a drink: yellow shirt, steel shaker, bottles blurred behind him. After a run of empty rooms, a pair of hands is enough to change the temperature of the whole series.",
+        ],
+      },
+    ],
+    gallery: [
+      {
+        src: "/images/gallery/photos/06.jpg",
+        alt: "Bar counter with stools and an angled mirrored canopy above",
+        caption: "The counter, under the mirrored canopy.",
+        span: "wide",
+      },
+      {
+        src: "/images/gallery/photos/07.jpg",
+        alt: "Back bar with a red cabinet, bottles and a television screen",
+        caption: "Back bar, red cabinet, one screen still on.",
+        span: "tall",
+      },
+      {
+        src: "/images/gallery/photos/46.jpg",
+        alt: "Bartender in a yellow shirt pouring a drink at a lit back bar",
+        caption: "The last frame of the night.",
         span: "tall",
       },
     ],
     credits:
-      "Commissioned by Atelier North for the essay ‘The Public Room’. Photographs by Harsh Singh, 2024. Medium format, colour negative.",
+      "Photographed on site in November 2024. Canon EOS R, available light, colour.",
   },
   {
-    slug: "night-shift",
+    slug: "the-dining-room",
     index: "03",
-    title: "Night Shift",
-    subtitle: "One car, one street, four in the morning.",
-    year: "2026",
-    category: "Automotive",
-    client: "Private commission",
-    role: "Photography & direction",
-    location: "Mumbai, India",
-    cover: "/images/night-01.jpg",
+    title: "The Dining Room",
+    subtitle: "Blue chairs, red banquettes.",
+    year: "2024",
+    category: "Interiors",
+    client: "Modern, Family Restaurant & Residence",
+    role: "Photography",
+    location: "Maharashtra, India",
+    cover: "/images/gallery/photos/23.jpg",
     coverAlt:
-      "A vintage silver sports car on wet asphalt at night under a sodium streetlamp",
+      "Long dining table with blue chairs, shot vertically into the room",
     summary:
-      "A commission from a collector who wanted his car photographed the way he remembers driving it — at night, in the rain, with nowhere to be.",
+      "Two dining rooms, one palette: pale timber, grey upholstery, teal chairs and a long run of pendant light.",
     intro:
-      "The brief arrived as a single sentence and a photograph from 1994. The car was to be photographed at night, on a real street, with the rain still on it. No studio, no smoke machine, no turntable.",
+      "There are two dining rooms in the building and they are dressed almost identically, which made the set about the differences instead: where the ceiling drops, where the arches appear, which room keeps its daylight and which one has none at all.",
     sections: [
       {
-        title: "The brief",
+        title: "The blue chairs",
         body: [
-          "We spent a week driving the same three kilometres of South Mumbai between midnight and dawn, waiting for a storm that never fully arrived. Most nights we came home with nothing.",
-          "On the fourth night it rained properly. The street was empty, the tarmac went black and reflective, and the sodium lamps gave the paint a colour it does not have in daylight.",
+          "Teal upholstery is the only saturated colour in the room, so it does most of the compositional work. A row of chairs turns a flat wall into a rhythm, and one chair pulled out of line is enough to make the frame feel used.",
+          "I shot the long table from the aisle rather than the head, which keeps the chairs overlapping and the room reading as one space instead of a series of place settings.",
         ],
       },
       {
-        title: "Working at the edge of the light",
+        title: "Two registers of light",
         body: [
-          "These frames were made with available light and one small torch, held off-camera and bounced off a wall. A long lens kept the street compressed and the background simple.",
-          "The car is never fully lit. A headlight, a wheel, the curve of a rear quarter — enough information for the eye to complete the rest. That felt closer to the memory than a clean product shot.",
+          "The front room has windows and a pale ceiling, and stays cool until the sun drops. The back room has no daylight at all; it runs on pendants and a run of small lamps along the wall, and warms up immediately.",
+          "Photographed in sequence, the two rooms behave like different times of day, which is why the edit moves from one to the other rather than mixing them.",
         ],
       },
       {
-        title: "The edit",
+        title: "Quiet hours",
         body: [
-          "Nine frames were printed at 60 × 90 cm for the owner’s garage. Three are shown here, alongside the route out of the city at 4.40am, which became the closing image of the set.",
+          "Nothing here was styled. The tables were as they were left between services, which is why the frames have a few chairs at the wrong angle and a menu on a table.",
+          "That small disorder is the difference between a photograph of a restaurant and a photograph of a showroom.",
         ],
       },
     ],
     gallery: [
       {
-        src: "/images/night-01.jpg",
-        alt: "Silver sports car on wet asphalt at night",
-        caption: "Rear three-quarter, 2.12am. Mumbai, 2026.",
+        src: "/images/gallery/photos/28.jpg",
+        alt: "Dining hall framed by arched windows and hanging lamps",
+        caption: "The front room, framed by its arches.",
         span: "wide",
       },
       {
-        src: "/images/night-02.jpg",
-        alt: "Close detail of a round headlight and chrome bumper in the rain",
-        caption: "Headlight, rain still on the paint.",
+        src: "/images/gallery/photos/31.jpg",
+        alt: "Dining room lit by a run of pendant lamps above red banquettes",
+        caption: "Pendants over the banquettes.",
         span: "wide",
       },
       {
-        src: "/images/film-dunes.jpg",
-        alt: "Dunes at first light with a line of footprints",
-        caption: "The route out of the city, 4.40am.",
-        span: "wide",
+        src: "/images/gallery/photos/19.jpg",
+        alt: "Dining hall with grey upholstered chairs and pale timber tables",
+        caption: "Grey upholstery, pale timber, no daylight.",
+        span: "tall",
       },
     ],
     credits:
-      "Private commission, 2026. Photographs by Harsh Singh. 35mm, available light. Prints at Atelier Nine, Mumbai.",
+      "Photographed on site in November 2024. Canon EOS R, available light, colour.",
   },
   {
-    slug: "salt-and-distance",
+    slug: "upstairs",
     index: "04",
-    title: "Salt & Distance",
-    subtitle: "A white room with no walls.",
-    year: "2023",
-    category: "Landscape",
-    client: "Commissioned by Meridian Review",
+    title: "Upstairs",
+    subtitle: "Corridor, room, basin.",
+    year: "2024",
+    category: "Interiors",
+    client: "Modern, Family Restaurant & Residence",
     role: "Photography",
-    location: "Rann of Kutch, India",
-    cover: "/images/salt-01.jpg",
-    coverAlt:
-      "A lone figure in a red shawl crossing the white salt desert at dawn",
+    location: "Maharashtra, India",
+    cover: "/images/gallery/photos/36.jpg",
+    coverAlt: "Long hotel corridor narrowing toward a lit doorway",
     summary:
-      "Photographs made over three mornings on the salt flats of Kutch, where the horizon disappears and distance becomes a colour.",
+      "The residential floor above the restaurant — one long corridor, the guest rooms off it, and the small bathrooms in between.",
     intro:
-      "There is a moment before sunrise on the salt flats when the ground and the sky are the same pale value, and the only thing that tells you where you are is a faint line of people walking out.",
+      "Upstairs is a different building in the same shell. The ceiling drops, the windows nearly disappear, and every surface is warm because all the light is coming from lamps on the walls.",
     sections: [
       {
-        title: "Scale, and the lack of it",
+        title: "The corridor",
         body: [
-          "Meridian Review asked for a photo essay about emptiness. I resisted the obvious frame — a tiny human in a vast white field — for two mornings before accepting that the obvious frame is obvious because it works.",
-          "What changed the series was waiting for the light to be flat enough that the figure loses its outline. At that hour the salt is neither white nor grey, and the sky is not quite anywhere.",
+          "A corridor is the easiest photograph in a hotel and the least interesting, unless you let it go on. I kept the far doorway small and lit and the near end dark, so the frame is mostly about distance.",
+          "One exposure, held steady: the length only works if the verticals stay true and the ceiling line is unbroken.",
         ],
       },
       {
-        title: "Three mornings",
+        title: "Space for one",
         body: [
-          "I walked out before the salt workers each day, carrying one camera and a light meter that kept disagreeing with itself. The first morning was clear and useless. The second had mist. The third had both, for about nine minutes.",
-          "The cracked ground studies came later, on the way back, when the sun was already too high and the landscape had stopped being romantic.",
+          "The rooms are small, so the camera stayed in the doorway and let the bed take the wall. Warm sconces either side of a padded headboard, a curtain that reaches the floor, and a bench at the foot of the bed.",
+          "Made at night, with the ceiling light off and only the reading lamps on, which is how the rooms are actually used.",
         ],
       },
       {
-        title: "What remains",
+        title: "Bathrooms",
         body: [
-          "The published edit ran to twelve pages. This selection keeps the sequence intact: wide, wide, detail, portrait, detail, wide. The endpoint is the same horizon we started with, which is the only honest way to end a series about distance.",
+          "The bathrooms are the quietest part of the set: one basin, one mirror, one line of tile. Round mirror, square tile, warm light — photographing them straight on was enough.",
         ],
       },
     ],
     gallery: [
       {
-        src: "/images/salt-01.jpg",
-        alt: "A distant figure in red on a vast white salt plain at dawn",
-        caption: "A figure in red, 6.50am. Little Rann, 2023.",
+        src: "/images/gallery/photos/39.jpg",
+        alt: "Bed with a pale headboard and warm wall lights",
+        caption: "A room with the reading lamps on.",
         span: "wide",
       },
       {
-        src: "/images/salt-02.jpg",
-        alt: "Cracked dry earth meeting a salt flat",
-        caption: "Ground study, cracked salt and earth.",
+        src: "/images/gallery/photos/42.jpg",
+        alt: "Twin beds under warm reading lights in a guest room",
+        caption: "Two beds, one switch.",
+        span: "wide",
+      },
+      {
+        src: "/images/gallery/photos/45.jpg",
+        alt: "Round mirror above a white basin against tiled walls",
+        caption: "Basin and mirror, the warmest corner upstairs.",
         span: "tall",
-      },
-      {
-        src: "/images/film-dunes.jpg",
-        alt: "Dunes at first light with footprints leading to the horizon",
-        caption: "The last morning, before the mist lifted.",
-        span: "wide",
       },
     ],
     credits:
-      "Commissioned by Meridian Review, 2023. Photographs and text by Harsh Singh. Medium format, colour negative. The series was printed in issue 14.",
+      "Photographed on site in November 2024. Canon EOS R, available light, colour.",
   },
   {
-    slug: "still",
+    slug: "service",
     index: "05",
-    title: "Still",
-    subtitle: "A weekly exercise in looking.",
-    year: "2025",
-    category: "Still life",
-    client: "Personal",
+    title: "Service",
+    subtitle: "The parts you don't book.",
+    year: "2024",
+    category: "Documentary",
+    client: "Modern, Family Restaurant & Residence",
     role: "Photography",
-    location: "The studio, Jaipur",
-    cover: "/images/still-01.jpg",
-    coverAlt: "Three pears and a brass cup on a dark table in hard window light",
+    location: "Maharashtra, India",
+    cover: "/images/gallery/photos/33.jpg",
+    coverAlt:
+      "Open kitchen with stainless counters and a bright extraction hood",
     summary:
-      "One afternoon a week, one window, whatever was on the table. A personal series about the smallest possible subject.",
+      "Behind the tables: the pass, the seafood tank, the entrance the guests never look at twice.",
     intro:
-      "The studio has one good window. On Thursday afternoons, when the sun is low enough to come in at an angle, I put something on the table and photograph it until the light is gone.",
+      "The last part of the shoot left the dining rooms and went where the work happens — a kitchen pass under white light, a tank lit red and blue, and a reception desk with a wall of plates behind it.",
     sections: [
       {
-        title: "The rule",
+        title: "The pass",
         body: [
-          "Nothing bought for the photographs. Fruit from the kitchen, a glass, a piece of cloth, the guitar that lives in the corner. The constraint is the point: if the picture is boring, it is my fault and not the subject’s.",
-          "Most weeks produce one usable frame. Some weeks produce none, which is also information about how I was looking.",
+          "Stainless steel, an extraction hood, a run of containers and one strip of white light. The kitchen is the only room in the building that is not designed for photographs, which is exactly why it was worth including.",
+          "Handheld, high ISO, no flash: the frame is grainy and slightly warm, and it is the only picture in the set that sounds like anything.",
         ],
       },
       {
-        title: "Working with one window",
+        title: "The tank",
         body: [
-          "The light moves about four centimetres a minute. That is enough time to make two exposures and not enough time to change your mind twice, which has been a good education in deciding before you set up.",
-          "I have stopped using a reflector. The shadow is the subject as much as the object is, and filling it in felt like explaining the joke.",
+          "The seafood tank sits at the back of the room in coloured light, with the day's fish laid out on ice beside it. Red and blue on the same surface is a difficult colour combination to hold together; photographed straight on it becomes the most graphic image in the series.",
         ],
       },
       {
-        title: "Where it goes",
+        title: "The entrance",
         body: [
-          "The series is ongoing and has no client. A selection of twelve prints was shown at a small group exhibition in Jaipur in late 2025, and a zine is in progress.",
+          "The set closes where the guests start: the plate wall, the chandelier, the orange sofa and the front desk. After the kitchen, the entrance looks like it belongs to a different building, which is the point of an entrance.",
         ],
       },
     ],
     gallery: [
       {
-        src: "/images/still-01.jpg",
-        alt: "Pears and a brass cup on a dark table",
-        caption: "Three pears, one brass cup. Thursday, 4.30pm.",
+        src: "/images/gallery/photos/44.jpg",
+        alt: "Seafood tank lit blue and red, with fish laid on ice",
+        caption: "The tank, red and blue.",
         span: "wide",
       },
       {
-        src: "/images/still-02.jpg",
-        alt: "A glass and folded linen on a pale ledge",
-        caption: "Glass and linen, the light almost gone.",
+        src: "/images/gallery/photos/34.jpg",
+        alt: "Crystal chandelier and a wall of plates above the entrance",
+        caption: "Chandelier, and the wall of plates.",
         span: "tall",
       },
       {
-        src: "/images/play-guitar.jpg",
-        alt: "An acoustic guitar leaning against a wall in a dim room",
-        caption: "The guitar, between takes.",
+        src: "/images/gallery/photos/38.jpg",
+        alt: "Reception desk with a member of staff and an orange sofa",
+        caption: "The desk, at the end of the shoot.",
         span: "wide",
       },
     ],
     credits:
-      "Personal series, 2024–ongoing. Photographs by Harsh Singh. Medium format, available window light. Shown at the Jaipur Open, 2025.",
+      "Photographed on site in November 2024. Canon EOS R, available light, colour.",
   },
 ];
 

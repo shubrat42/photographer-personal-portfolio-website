@@ -45,8 +45,10 @@ Everything lives in `src/content/`:
 Add a project by adding an object to the relevant array; routes, index pages,
 sitemap and metadata are generated from the data. No page edits required.
 
-Images sit in `public/images/`. Replace a file and keep the filename, or update
-the `src` in the content files.
+Every image on the site is a real photograph from the interiors shoot, and they
+all live in `public/images/gallery/photos/` (900px, quality 80). Pages point at
+those files directly, so swapping a frame only means updating its `src` in the
+content file.
 
 ## Design notes
 

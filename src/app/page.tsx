@@ -8,26 +8,27 @@ import { HeroSlideshow } from "@/components/hero-slideshow";
 
 const heroSlides = [
   {
-    src: "/images/monsoon-01.jpg",
-    alt: "A rain-soaked stone courtyard in Jaipur with a lone figure walking under an umbrella",
+    src: "/images/gallery/photos/01.jpg",
+    alt: "Long covered terrace with tables set between planting and a green-lit stone floor",
   },
   {
-    src: "/images/hero-portrait.jpg",
-    alt: "Portrait of a woman beside a tall window in warm light",
-    position: "50% 30%",
+    src: "/images/gallery/photos/23.jpg",
+    alt: "Long dining table with blue chairs, shot vertically into the room",
+    position: "50% 40%",
   },
   {
-    src: "/images/concrete-01.jpg",
-    alt: "A brutalist concrete staircase and curved wall in hard midday sunlight",
-    position: "40% 50%",
+    src: "/images/gallery/photos/28.jpg",
+    alt: "Dining hall framed by arched windows and hanging lamps",
+    position: "50% 50%",
   },
   {
-    src: "/images/night-01.jpg",
-    alt: "A vintage silver sports car on wet asphalt at night under a sodium streetlamp",
+    src: "/images/gallery/photos/46.jpg",
+    alt: "Bartender in a yellow shirt pouring a drink at a lit back bar",
+    position: "50% 35%",
   },
   {
-    src: "/images/salt-01.jpg",
-    alt: "A lone figure in a red shawl crossing the white salt desert at dawn",
+    src: "/images/gallery/photos/14.jpg",
+    alt: "Restaurant frontage with two white cars parked below the sign",
   },
 ];
 
@@ -95,12 +96,12 @@ export default function HomePage() {
 
       <Marquee
         items={[
-          { src: "/images/monsoon-02.jpg", alt: "", caption: "Bundi · 2025" },
-          { src: "/images/concrete-01.jpg", alt: "", caption: "Chandigarh · 2024" },
-          { src: "/images/salt-01.jpg", alt: "", caption: "Kutch · 2023" },
-          { src: "/images/night-02.jpg", alt: "", caption: "Mumbai · 2026" },
-          { src: "/images/still-01.jpg", alt: "", caption: "Studio · 2025" },
-          { src: "/images/hero-portrait.jpg", alt: "", caption: "Portrait · 2025" },
+          { src: "/images/gallery/photos/09.jpg", alt: "", caption: "The terrace · 2024" },
+          { src: "/images/gallery/photos/24.jpg", alt: "", caption: "Dining room · 2024" },
+          { src: "/images/gallery/photos/36.jpg", alt: "", caption: "Upstairs · 2024" },
+          { src: "/images/gallery/photos/44.jpg", alt: "", caption: "The tank · 2024" },
+          { src: "/images/gallery/photos/05.jpg", alt: "", caption: "The bar · 2024" },
+          { src: "/images/gallery/photos/39.jpg", alt: "", caption: "A room · 2024" },
         ]}
       />
 

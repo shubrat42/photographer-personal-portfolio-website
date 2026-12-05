@@ -74,14 +74,14 @@ export default function ContactPage() {
 
             <div className="relative mt-12 aspect-[4/3] overflow-hidden bg-paper-2">
               <Image
-                src="/images/monsoon-02.jpg"
-                alt="A figure crossing heavy rain at dusk under a streetlamp"
+                src="/images/gallery/photos/22.jpg"
+                alt="Defocused lights and foliage in green and amber"
                 fill
                 sizes="(min-width: 768px) 40vw, 100vw"
                 className="object-cover"
               />
               <p className="label-sm absolute bottom-3 left-3 bg-cream/85 px-2 py-1 text-ink/70 backdrop-blur-sm">
-                Bundi, 2025
+                The terrace, 2024
               </p>
             </div>
           </div>

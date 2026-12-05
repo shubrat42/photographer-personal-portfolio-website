@@ -7,11 +7,11 @@ import { useEffect, useRef, useState } from "react";
 import { site } from "@/content/site";
 
 const menuImages: Record<string, string> = {
-  "/work": "/images/concrete-01.jpg",
-  "/gallery": "/images/still-01.jpg",
-  "/gallery/photos": "/images/still-01.jpg",
-  "/gallery/videos": "/images/film-dunes.jpg",
-  "/contact": "/images/monsoon-02.jpg",
+  "/work": "/images/gallery/photos/06.jpg",
+  "/gallery": "/images/gallery/photos/01.jpg",
+  "/gallery/photos": "/images/gallery/photos/01.jpg",
+  "/gallery/videos": "/images/gallery/photos/13.jpg",
+  "/contact": "/images/gallery/photos/35.jpg",
 };
 
 export function Header() {
