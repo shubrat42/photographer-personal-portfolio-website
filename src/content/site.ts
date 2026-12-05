@@ -10,9 +10,13 @@ export const site = {
   availability: "Booking commissions — 2027",
   navigation: [
     { label: "Work", href: "/work" },
-    { label: "Play", href: "/play" },
-    { label: "Film", href: "/film" },
-    { label: "After hours", href: "/experiments" },
+    {
+      label: "Gallery",
+      children: [
+        { label: "Photos", href: "/gallery/photos" },
+        { label: "Videos", href: "/gallery/videos" },
+      ],
+    },
     { label: "Contact", href: "/contact" },
   ],
   socials: [
@@ -23,3 +27,4 @@ export const site = {
 } as const;
 
 export type NavItem = (typeof site.navigation)[number];
+export type NavLink = { label: string; href: string };

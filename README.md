@@ -3,8 +3,8 @@
 A complete, production-ready photographer portfolio built with Next.js (App
 Router), TypeScript and Tailwind CSS v4. The structure and interaction model
 follow the reference the brief pointed at — editorial type, full-bleed imagery,
-a scroll-driven film, a play room and an after-hours index — with original copy,
-original placeholder photography and a fresh visual identity.
+a rotating hero and a floating image-led menu — with original copy, original
+placeholder photography and a fresh visual identity.
 
 > **Harsh Singh** is the photographer. The remaining copy, email, domain and
 > social links are still placeholders, ready to be replaced with the owner's own
@@ -23,13 +23,11 @@ npm run start   # serve the production build
 
 | Route | What it is |
 | --- | --- |
-| `/` | Hero, approach, selected work, play teaser, film teaser, after hours, contact band |
+| `/` | Hero, approach, selected work, contact band |
 | `/work` | Filterable index of all projects |
 | `/work/[slug]` | Case study: cover, overview, meta, narrative, gallery + lightbox, next project |
-| `/play` | Five curiosity chapters with sticky imagery and an index |
-| `/film` | Cinematic scroll film with cross-fading stills, progress rail and credits |
-| `/experiments` | After-hours project index |
-| `/experiments/[slug]` | Project detail with steps, narrative and gallery |
+| `/gallery/photos` | Photo gallery (empty shell, awaiting content) |
+| `/gallery/videos` | Video gallery (empty shell, awaiting content) |
 | `/contact` | Studio details and a form that composes an email draft |
 | `not-found` | 404 |
 
@@ -42,9 +40,6 @@ Everything lives in `src/content/`:
 
 - `site.ts` — name, role, tagline, email, location, socials, navigation.
 - `work.ts` — projects, each with meta, narrative sections, gallery and credits.
-- `play.ts` — the five play chapters.
-- `experiments.ts` — after-hours projects.
-- `film.ts` — film intro, chapters and credits.
 
 Add a project by adding an object to the relevant array; routes, index pages,
 sitemap and metadata are generated from the data. No page edits required.
@@ -58,8 +53,8 @@ the `src` in the content files.
 - Display face: Instrument Serif. UI face: Inter Tight.
 - Reveal animations use a single IntersectionObserver per block and are disabled
   under `prefers-reduced-motion`.
-- The film experience uses a sticky media layer with scroll-observed text
-  chapters; no scroll libraries or canvas dependencies.
+- The navigation is a single floating capsule; Gallery expands in place to
+  Photos and Videos. No scroll libraries or canvas dependencies.
 
 ## Before going live
 

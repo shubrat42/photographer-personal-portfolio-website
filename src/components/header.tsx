@@ -8,20 +8,25 @@ import { site } from "@/content/site";
 
 const menuImages: Record<string, string> = {
   "/work": "/images/concrete-01.jpg",
-  "/play": "/images/play-guitar.jpg",
-  "/film": "/images/film-dunes.jpg",
-  "/experiments": "/images/still-01.jpg",
+  "/gallery": "/images/still-01.jpg",
+  "/gallery/photos": "/images/still-01.jpg",
+  "/gallery/videos": "/images/film-dunes.jpg",
   "/contact": "/images/monsoon-02.jpg",
 };
 
 export function Header() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const [galleryOpen, setGalleryOpen] = useState(false);
   const toggleRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     setOpen(false);
   }, [pathname]);
+
+  useEffect(() => {
+    if (!open) setGalleryOpen(false);
+  }, [open]);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -111,6 +116,97 @@ export function Header() {
               <div className="max-h-[calc(100svh-7rem)] overflow-y-auto overscroll-contain border-t border-ink/10 px-5 pb-5 pt-1">
                 <nav aria-label="Sections" className="flex flex-col">
                   {site.navigation.map((item, index) => {
+                    if ("children" in item) {
+                      const active = pathname.startsWith("/gallery");
+
+                      return (
+                        <div
+                          key={item.label}
+                          className={index === 0 ? "" : "border-t border-ink/10"}
+                        >
+                          <button
+                            type="button"
+                            onClick={() => setGalleryOpen((value) => !value)}
+                            aria-expanded={galleryOpen}
+                            aria-controls="gallery-submenu"
+                            className="group flex w-full items-center py-3 text-left"
+                          >
+                            <span className="relative mr-3 h-[46px] w-16 shrink-0 overflow-hidden rounded-[5px] md:mr-0 md:h-[58px] md:w-0 md:opacity-0 md:transition-all md:duration-500 md:ease-[cubic-bezier(0.16,1,0.3,1)] md:group-hover:mr-5 md:group-hover:w-[82px] md:group-hover:opacity-100">
+                              <Image
+                                src={menuImages["/gallery"]}
+                                alt=""
+                                fill
+                                sizes="82px"
+                                className="object-cover"
+                              />
+                            </span>
+
+                            <span
+                              className={`display flex-1 text-[clamp(1.7rem,7.4vw,3.35rem)] leading-none transition-colors duration-300 ${
+                                active
+                                  ? "text-ink"
+                                  : "text-ink/65 group-hover:text-ink"
+                              }`}
+                            >
+                              {item.label}
+                            </span>
+
+                            <span
+                              className={`ml-4 flex items-center gap-3 ${
+                                active ? "text-ember" : "text-mute"
+                              }`}
+                            >
+                              <span className="label-sm">
+                                {String(index + 1).padStart(2, "0")}
+                              </span>
+                              <span
+                                aria-hidden
+                                className={`text-[11px] leading-none transition-transform duration-500 ${
+                                  galleryOpen ? "rotate-180" : ""
+                                }`}
+                              >
+                                ⌄
+                              </span>
+                            </span>
+                          </button>
+
+                          <div
+                            id="gallery-submenu"
+                            aria-hidden={!galleryOpen}
+                            inert={!galleryOpen}
+                            className={`grid transition-[grid-template-rows,opacity] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${
+                              galleryOpen
+                                ? "grid-rows-[1fr] opacity-100"
+                                : "grid-rows-[0fr] opacity-0"
+                            }`}
+                          >
+                            <div className="min-h-0 overflow-hidden">
+                              <div className="flex flex-col pb-4 pl-[4.75rem] pr-1 md:pl-1">
+                                {item.children.map((child) => (
+                                  <Link
+                                    key={child.href}
+                                    href={child.href}
+                                    onClick={() => setOpen(false)}
+                                    className="group/sub flex items-center justify-between gap-4 border-t border-ink/10 py-3 first:border-t-0"
+                                  >
+                                    <span className="display text-[clamp(1.15rem,4vw,1.5rem)] leading-none text-ink/60 transition-colors duration-300 group-hover/sub:text-ink">
+                                      {child.label}
+                                    </span>
+                                    <span
+                                      aria-hidden
+                                      className="label-sm text-mute transition-all duration-300 group-hover/sub:-translate-y-0.5 group-hover/sub:translate-x-0.5 group-hover/sub:text-ink"
+                                    >
+                                      ↗
+                                    </span>
+                                  </Link>
+                                ))}
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      );
+                    }
+
                     const active =
                       pathname === item.href ||
                       pathname.startsWith(`${item.href}/`);

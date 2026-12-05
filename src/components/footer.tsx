@@ -42,16 +42,34 @@ export function Footer() {
           <div className="md:col-span-3 md:col-start-7">
             <p className="label-sm text-mute">Navigate</p>
             <ul className="mt-5 space-y-3">
-              {site.navigation.map((item) => (
-                <li key={item.href}>
-                  <Link
-                    href={item.href}
-                    className="link-line text-sm text-ink/70 transition-colors hover:text-ink"
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
+              {site.navigation.map((item) =>
+                "children" in item ? (
+                  <li key={item.label}>
+                    <span className="text-sm text-ink/70">{item.label}</span>
+                    <ul className="mt-2 space-y-2 border-l border-ink/10 pl-3">
+                      {item.children.map((child) => (
+                        <li key={child.href}>
+                          <Link
+                            href={child.href}
+                            className="link-line text-sm text-ink/70 transition-colors hover:text-ink"
+                          >
+                            {child.label}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </li>
+                ) : (
+                  <li key={item.href}>
+                    <Link
+                      href={item.href}
+                      className="link-line text-sm text-ink/70 transition-colors hover:text-ink"
+                    >
+                      {item.label}
+                    </Link>
+                  </li>
+                ),
+              )}
             </ul>
           </div>
 
